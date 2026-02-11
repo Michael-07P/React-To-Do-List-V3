@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-To-Do-List-V3/static/css/main.0ab278fc.css",
+    "main.js": "/React-To-Do-List-V3/static/js/main.1267605c.js",
+    "index.html": "/React-To-Do-List-V3/index.html",
+    "main.0ab278fc.css.map": "/React-To-Do-List-V3/static/css/main.0ab278fc.css.map",
+    "main.1267605c.js.map": "/React-To-Do-List-V3/static/js/main.1267605c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0ab278fc.css",
+    "static/js/main.1267605c.js"
+  ]
+}
